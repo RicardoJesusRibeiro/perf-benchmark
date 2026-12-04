@@ -1,0 +1,574 @@
+{
+  "date": "2026-12-04",
+  "timestamp": "2026-12-04T15:38:40.901Z",
+  "sites": {
+    "continente": {
+      "name": "Continente",
+      "pages": {
+        "homepage": {
+          "mobile": {
+            "performanceScore": 23,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 7727.0029454494925,
+            "fid": 713,
+            "cls": 0.2098743741962916,
+            "fcp": 3658.7017721145926,
+            "tti": 44292.85561083418,
+            "tbt": 1555.8078977707228,
+            "si": 13559.318009399554,
+            "lcpField": 2819,
+            "fidField": null,
+            "clsField": 30,
+            "fcpField": 2110
+          },
+          "desktop": {
+            "performanceScore": 52,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 1821.0057885842011,
+            "fid": 647,
+            "cls": 0.09244705920927822,
+            "fcp": 727.0039473118582,
+            "tti": 9105.626838740593,
+            "tbt": 992.9999999999991,
+            "si": 3838.6975532970237,
+            "lcpField": 2183,
+            "fidField": null,
+            "clsField": 7,
+            "fcpField": 1666
+          }
+        },
+        "category": {
+          "mobile": {
+            "performanceScore": 19,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 7899.432140251021,
+            "fid": 523,
+            "cls": 0.2247873633049818,
+            "fcp": 4319.943554958247,
+            "tti": 33049.48814203004,
+            "tbt": 2915,
+            "si": 8982.35524423229,
+            "lcpField": 3388,
+            "fidField": null,
+            "clsField": 45,
+            "fcpField": 1768
+          },
+          "desktop": {
+            "performanceScore": 34,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 1420.4340723632306,
+            "fid": 402.0000000000002,
+            "cls": 0.6381931870011698,
+            "fcp": 801.6474407884928,
+            "tti": 7502.77263846463,
+            "tbt": 1303.5000000000011,
+            "si": 3708.6802956755673,
+            "lcpField": 3736,
+            "fidField": null,
+            "clsField": 41,
+            "fcpField": 2190
+          }
+        },
+        "pdp": {
+          "mobile": {
+            "performanceScore": 15,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 12913.93490410805,
+            "fid": 253,
+            "cls": 0.3055113000917639,
+            "fcp": 9476.776686107074,
+            "tti": 36532.16698341927,
+            "tbt": 1446.5,
+            "si": 10028.559429669738,
+            "lcpField": 3028,
+            "fidField": null,
+            "clsField": 27,
+            "fcpField": 1556
+          },
+          "desktop": {
+            "performanceScore": 33,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 4359.2950748802095,
+            "fid": 322,
+            "cls": 0.05280471581122488,
+            "fcp": 1803.268706471187,
+            "tti": 6931.737040636663,
+            "tbt": 1500.4999999999995,
+            "si": 3608.0778363018762,
+            "lcpField": 2589,
+            "fidField": null,
+            "clsField": 19,
+            "fcpField": 1446
+          }
+        },
+        "cart": {
+          "mobile": {
+            "performanceScore": 11,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 16077.102399278192,
+            "fid": 459,
+            "cls": 0.30575834077893654,
+            "fcp": 9524.896466968963,
+            "tti": 36626.29438675607,
+            "tbt": 2501,
+            "si": 11613.19852044716,
+            "lcpField": 3028,
+            "fidField": null,
+            "clsField": 27,
+            "fcpField": 1556
+          },
+          "desktop": {
+            "performanceScore": 34,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 4353.827144811275,
+            "fid": 202,
+            "cls": 0.07445318991229599,
+            "fcp": 1773.694029185569,
+            "tti": 6899.736174691146,
+            "tbt": 943.0000000000002,
+            "si": 3880.8129773533465,
+            "lcpField": 2589,
+            "fidField": null,
+            "clsField": 19,
+            "fcpField": 1446
+          }
+        }
+      }
+    },
+    "auchan": {
+      "name": "Auchan",
+      "pages": {
+        "homepage": {
+          "mobile": {
+            "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+          },
+          "desktop": {
+            "performanceScore": 38,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 4774.067763201864,
+            "fid": 334.00000000000045,
+            "cls": 0.012275278660459984,
+            "fcp": 646.008603003099,
+            "tti": 5512.458108602894,
+            "tbt": 1773.000000000001,
+            "si": 4663.83735217524,
+            "lcpField": 3651,
+            "fidField": null,
+            "clsField": 1,
+            "fcpField": 1654
+          }
+        },
+        "category": {
+          "mobile": {
+            "performanceScore": 80,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 2449.682529667797,
+            "fid": 146,
+            "cls": null,
+            "fcp": 2449.682529667797,
+            "tti": 10788.49836423336,
+            "tbt": 345.0000000000009,
+            "si": 6769.719435659733,
+            "lcpField": 2129,
+            "fidField": null,
+            "clsField": 1,
+            "fcpField": 1526
+          },
+          "desktop": {
+            "performanceScore": 90,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 821.1615649611153,
+            "fid": 109,
+            "cls": 0.00302442291386305,
+            "fcp": 464.7327527478886,
+            "tti": 2301.3478392837424,
+            "tbt": 202.49999999999977,
+            "si": 1811.8800066197841,
+            "lcpField": 2329,
+            "fidField": null,
+            "clsField": 5,
+            "fcpField": 1892
+          }
+        },
+        "pdp": {
+          "mobile": {
+            "performanceScore": 89,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 2419.422999675947,
+            "fid": 86,
+            "cls": null,
+            "fcp": 2419.422999675947,
+            "tti": 9238.893568127096,
+            "tbt": 58.5,
+            "si": 6523.053052299843,
+            "lcpField": 2129,
+            "fidField": null,
+            "clsField": 1,
+            "fcpField": 1526
+          },
+          "desktop": {
+            "performanceScore": 98,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 690.2563422351292,
+            "fid": 69,
+            "cls": 0.0012757243105155133,
+            "fcp": 455.7216025178181,
+            "tti": 1743.2315981154072,
+            "tbt": 31,
+            "si": 1539.0160971751448,
+            "lcpField": 2329,
+            "fidField": null,
+            "clsField": 5,
+            "fcpField": 1892
+          }
+        },
+        "cart": {
+          "mobile": {
+            "performanceScore": 67,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 9854.544009000521,
+            "fid": 121,
+            "cls": 0.00337728634176674,
+            "fcp": 1691.738328530102,
+            "tti": 10694.589990371609,
+            "tbt": 230.5,
+            "si": 4673.654282120212,
+            "lcpField": 2129,
+            "fidField": null,
+            "clsField": 1,
+            "fcpField": 1526
+          },
+          "desktop": {
+            "performanceScore": 94,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 841.1703367374786,
+            "fid": 107,
+            "cls": 0.002396210450539503,
+            "fcp": 460.7344482803905,
+            "tti": 2259.362323546215,
+            "tbt": 149,
+            "si": 1566.737273711166,
+            "lcpField": 2329,
+            "fidField": null,
+            "clsField": 5,
+            "fcpField": 1892
+          }
+        }
+      }
+    },
+    "pingodoce": {
+      "name": "Pingo Doce",
+      "pages": {
+        "homepage": {
+          "mobile": {
+            "performanceScore": 38,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 11401.131743211892,
+            "fid": 465,
+            "cls": 0.003703150707102844,
+            "fcp": 2551.026704705114,
+            "tti": 23415.22374058859,
+            "tbt": 1189.5,
+            "si": 12225.886702187225,
+            "lcpField": 2718,
+            "fidField": null,
+            "clsField": 4,
+            "fcpField": 1671
+          },
+          "desktop": {
+            "performanceScore": 25,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 2961.057829324547,
+            "fid": 287.9999999999998,
+            "cls": 0.7992211246200608,
+            "fcp": 616.0088473766325,
+            "tti": 4559.657419478205,
+            "tbt": 736.5,
+            "si": 4024.374492830033,
+            "lcpField": 2363,
+            "fidField": null,
+            "clsField": 26,
+            "fcpField": 1366
+          }
+        },
+        "category": {
+          "mobile": {
+            "performanceScore": 88,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 2430.6773220859372,
+            "fid": 167,
+            "cls": null,
+            "fcp": 2130.6773220859372,
+            "tti": 8048.322637979568,
+            "tbt": 195,
+            "si": 5623.086903420805,
+            "lcpField": 2175,
+            "fidField": null,
+            "clsField": 1,
+            "fcpField": 1518
+          },
+          "desktop": {
+            "performanceScore": 91,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 885.4692650756815,
+            "fid": 114,
+            "cls": 0.0005657475131939726,
+            "fcp": 805.4692650756815,
+            "tti": 2186.651307125986,
+            "tbt": 123,
+            "si": 2664.53213864719,
+            "lcpField": 1792,
+            "fidField": null,
+            "clsField": 15,
+            "fcpField": 1349
+          }
+        },
+        "pdp": {
+          "mobile": {
+            "performanceScore": 78,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 2702.014547249566,
+            "fid": 290,
+            "cls": 0.009112463695383037,
+            "fcp": 2252.014547249566,
+            "tti": 9198.193684772988,
+            "tbt": 439.5,
+            "si": 6081.889372214914,
+            "lcpField": 2175,
+            "fidField": null,
+            "clsField": 1,
+            "fcpField": 1518
+          },
+          "desktop": {
+            "performanceScore": 73,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 908.0176125140367,
+            "fid": 354,
+            "cls": null,
+            "fcp": 563.0141198081695,
+            "tti": 2466.8182405698744,
+            "tbt": 525.8994606203396,
+            "si": 1999.3763710382962,
+            "lcpField": 1792,
+            "fidField": null,
+            "clsField": 15,
+            "fcpField": 1349
+          }
+        },
+        "cart": {
+          "mobile": {
+            "performanceScore": 90,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 2702.0120817024076,
+            "fid": 136,
+            "cls": 0.009112463695383037,
+            "fcp": 2252.0120817024076,
+            "tti": 9039.32388168447,
+            "tbt": 96,
+            "si": 4676.198263969829,
+            "lcpField": 2175,
+            "fidField": null,
+            "clsField": 1,
+            "fcpField": 1518
+          },
+          "desktop": {
+            "performanceScore": 93,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 863.0133737254405,
+            "fid": 166.99999999999977,
+            "cls": 0.003042903279817274,
+            "fcp": 578.0133737254405,
+            "tti": 2019.6610046896235,
+            "tbt": 118.49999999999989,
+            "si": 2203.330530483019,
+            "lcpField": 1792,
+            "fidField": null,
+            "clsField": 15,
+            "fcpField": 1349
+          }
+        }
+      }
+    },
+    "elcorteingles": {
+      "name": "El Corte Inglés",
+      "pages": {
+        "homepage": {
+          "mobile": {
+            "performanceScore": 24,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 15154.54106319997,
+            "fid": 1105,
+            "cls": 0.07776427703523693,
+            "fcp": 6681.517048000603,
+            "tti": 48537.83011611784,
+            "tbt": 5293.497380380424,
+            "si": 15687.80030059527,
+            "lcpField": 2105,
+            "fidField": null,
+            "clsField": 9,
+            "fcpField": 1659
+          },
+          "desktop": {
+            "performanceScore": 35,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 4034.030880084909,
+            "fid": 723.0000000000009,
+            "cls": 0.03518794888332369,
+            "fcp": 1564.0105241553833,
+            "tti": 9269.104872787437,
+            "tbt": 1872.500000000005,
+            "si": 4116.721262689972,
+            "lcpField": 1944,
+            "fidField": null,
+            "clsField": 37,
+            "fcpField": 1212
+          }
+        },
+        "category": {
+          "mobile": {
+            "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+          },
+          "desktop": {
+            "performanceScore": 35,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 3162.0014292793403,
+            "fid": 409.00000000000045,
+            "cls": 0.18745974769540114,
+            "fcp": 1176.0014292793405,
+            "tti": 5344.275552377145,
+            "tbt": 1807.7490256642266,
+            "si": 2769.251042161773,
+            "lcpField": 1242,
+            "fidField": null,
+            "clsField": 14,
+            "fcpField": 1080
+          }
+        },
+        "pdp": {
+          "mobile": {
+            "performanceScore": 28,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 18529.503288696,
+            "fid": 592,
+            "cls": 0.00188700282797706,
+            "fcp": 6320.500818385179,
+            "tti": 24670.997390144737,
+            "tbt": 2093.9991816148204,
+            "si": 11235.162908436825,
+            "lcpField": 3361,
+            "fidField": null,
+            "clsField": 122,
+            "fcpField": 2727
+          },
+          "desktop": {
+            "performanceScore": 38,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 4143.713761553205,
+            "fid": 492,
+            "cls": 0.00376265205189664,
+            "fcp": 1215.5420514530895,
+            "tti": 5118.245257445929,
+            "tbt": 1468.457948546911,
+            "si": 3407.4365824536017,
+            "lcpField": 2888,
+            "fidField": null,
+            "clsField": 77,
+            "fcpField": 2521
+          }
+        },
+        "cart": {
+          "mobile": {
+            "performanceScore": 55,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 2297.006652580705,
+            "fid": 1944.0000000000036,
+            "cls": 0.06390985769101869,
+            "fcp": 2297.006652580705,
+            "tti": 31393.24896467904,
+            "tbt": 6429.504298885726,
+            "si": 12214.651364868761,
+            "lcpField": 1532,
+            "fidField": null,
+            "clsField": 12,
+            "fcpField": 1390
+          },
+          "desktop": {
+            "performanceScore": 62,
+            "accessibilityScore": 0,
+            "seoScore": 0,
+            "bestPracticesScore": 0,
+            "lcp": 582.0066110354596,
+            "fid": 595,
+            "cls": 0.004435269921682286,
+            "fcp": 582.0066110354596,
+            "tti": 6272.117318339271,
+            "tbt": 2215.499999999998,
+            "si": 3289.994031452795,
+            "lcpField": 1242,
+            "fidField": null,
+            "clsField": 14,
+            "fcpField": 1080
+          }
+        }
+      }
+    }
+  }
+}
